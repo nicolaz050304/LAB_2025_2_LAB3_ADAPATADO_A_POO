@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "LAB_2025_2_LAB3_ADAPATADO_A_POO",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "LAB_2025_2_LAB3_ADAPATADO_A_POO::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LAB_2025_2_LAB3_ADAPATADO_A_POO-Debug-6651c0f45a1b4db72997.json",
+					"name" : "LAB_2025_2_LAB3_ADAPATADO_A_POO",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/nicol/Documents/PUCP/PRO2/POO/LAB_2025_2_LAB3_ADAPATADO_A_POO/cmake-build-debug",
+		"source" : "C:/Users/nicol/Documents/PUCP/PRO2/POO/LAB_2025_2_LAB3_ADAPATADO_A_POO"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
